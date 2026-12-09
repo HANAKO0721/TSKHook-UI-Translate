@@ -1,0 +1,457 @@
+[
+  {
+    "source": "イベントアイテム",
+    "path": "Controller/PresenterRoot/Warehouse(Clone)/View/TopRoot/WarehouseTopView(Clone)/Canvas/WarehouseRoot/Tab/TabRoot/item3/TKSTextTMPGUI",
+    "maxSize": 21.65
+  },
+  {
+    "source": "コメント",
+    "paths": [
+      "Controller/PopupCanvasFirst/PopupProfileCardView(Clone)/Window/CardRoot/CardInfoRoot/CommentRow/LabelBg/Label",
+      "Controller/PopupCanvasFirst/PopupProfileCardEditView(Clone)/Window/Body/CardPreview/CardRoot/CardInfoRoot/CommentRow/LabelBg/Label"
+    ],
+    "maxSize": 7.5
+  },
+  {
+    "source": " プレイヤーID",
+    "path": "Controller/PopupCanvasFirst/PopupProfileCardView(Clone)/Window/CardRoot/CardInfoRoot/PlayerIdRow/LabelBg/Label",
+    "maxSize": 8.3
+  },
+  {
+    "source": "プレイヤーID",
+    "path": "Controller/PopupCanvasFirst/PopupProfileCardEditView(Clone)/Window/Body/CardPreview/CardRoot/CardInfoRoot/PlayerIdRow/LabelBg/Label",
+    "maxSize": 8.75
+  },
+  {
+    "source": "メインで選択した星騎士をお気に入りにも設定",
+    "path": "Controller/PopupCanvasFirst/PopupProfileCardEditView(Clone)/Window/Body/CheckBox/Toggle/TKSTextTMPGUI",
+    "maxSize": 15.2
+  },
+  {
+    "source": "ディフェンス",
+    "paths": [
+      "Controller/PresenterRoot/PictureBook(Clone)/View/UnitProfileRoot/PictureBookUnitProfileRootView(Clone)/Canvas/CharaNameRoot_Shared/TypeRoot/typeBg/type_panel/TKSTextTMPGUI",
+      "Controller/PresenterRoot/Gacha(Clone)/View/GachaUnitDetail/CharaDetailView(Clone)/Canvas/CharaNameRoot/TypeRoot/typeBg/type_panel/TKSTextTMPGUI"
+    ],
+    "maxSize": 15.2
+  },
+  {
+    "source": "[星降らしの魔法使い]ノルトハウゼン装飾品",
+    "path": "Controller/PresenterRoot/PictureBook(Clone)/View/EquipRoot/PictureBookEquipView(Clone)/StatusCanvas/StatusRoot/StatusView/Info/TypeTextRoot/part",
+    "maxSize": 16.55
+  },
+  {
+    "source": "[月下魔弾の魔女兎]トリュファイナ装飾品",
+    "path": "Controller/PresenterRoot/PictureBook(Clone)/View/EquipRoot/PictureBookEquipView(Clone)/StatusCanvas/StatusRoot/StatusView/Info/TypeTextRoot/part",
+    "maxSize": 17.45
+  },
+  {
+    "source": "イベントストーリー詳細",
+    "path": "Controller/HeaderFooterCanvas/HeaderRoot/HeaderView(Clone)/OtherHierarchyHeader/ScreenName/TKSTextTMPGUI",
+    "maxSize": 22.7
+  },
+  {
+    "source": "元気娘のエレガントメイド道　第1話",
+    "pathPrefix": "Controller/PresenterRoot/Story(Clone)/View/EventStoryRoot/EventStoryListView(Clone)/Canvas/Window/StoryList/DetailListRoot/DetailStoryListView/Viewport/Content/",
+    "pathSuffix": "/Trigger/TKSTextTMPGUI",
+    "maxSize": 20.7
+  },
+  {
+    "sources": [
+      "元気娘のエレガントメイド道　第2話",
+      "元気娘のエレガントメイド道　第5話",
+      "元気娘のエレガントメイド道　第6話"
+    ],
+    "pathPrefix": "Controller/PresenterRoot/Story(Clone)/View/EventStoryRoot/EventStoryListView(Clone)/Canvas/Window/StoryList/DetailListRoot/DetailStoryListView/Viewport/Content/",
+    "pathSuffix": "/Trigger/TKSTextTMPGUI",
+    "maxSize": 20.5
+  },
+  {
+    "sources": [
+      "元気娘のエレガントメイド道　第3話",
+      "元気娘のエレガントメイド道　第7話",
+      "元気娘のエレガントメイド道　第8話"
+    ],
+    "pathPrefix": "Controller/PresenterRoot/Story(Clone)/View/EventStoryRoot/EventStoryListView(Clone)/Canvas/Window/StoryList/DetailListRoot/DetailStoryListView/Viewport/Content/",
+    "pathSuffix": "/Trigger/TKSTextTMPGUI",
+    "maxSize": 20.55
+  },
+  {
+    "source": "元気娘のエレガントメイド道　第4話",
+    "pathPrefix": "Controller/PresenterRoot/Story(Clone)/View/EventStoryRoot/EventStoryListView(Clone)/Canvas/Window/StoryList/DetailListRoot/DetailStoryListView/Viewport/Content/",
+    "pathSuffix": "/Trigger/TKSTextTMPGUI",
+    "maxSize": 20.45
+  },
+  {
+    "source": "ゴーストハロウィンパーティー　第1話",
+    "pathPrefix": "Controller/PresenterRoot/Story(Clone)/View/EventStoryRoot/EventStoryListView(Clone)/Canvas/Window/StoryList/DetailListRoot/DetailStoryListView/Viewport/Content/",
+    "pathSuffix": "/Trigger/TKSTextTMPGUI",
+    "maxSize": 19.5
+  },
+  {
+    "source": "ゴーストハロウィンパーティー　第2話",
+    "path": "Controller/PopupCanvasFirst/PopupEventUnlockStoryListView(Clone)/Window/Body/StoryListView/Viewport/Content/item0/Trigger/TKSTextTMPGUI",
+    "pathPrefix": "Controller/PresenterRoot/Story(Clone)/View/EventStoryRoot/EventStoryListView(Clone)/Canvas/Window/StoryList/DetailListRoot/DetailStoryListView/Viewport/Content/",
+    "pathSuffix": "/Trigger/TKSTextTMPGUI",
+    "maxSize": 19.35
+  },
+  {
+    "source": "ゴーストハロウィンパーティー　第3話",
+    "pathPrefix": "Controller/PresenterRoot/Story(Clone)/View/EventStoryRoot/EventStoryListView(Clone)/Canvas/Window/StoryList/DetailListRoot/DetailStoryListView/Viewport/Content/",
+    "pathSuffix": "/Trigger/TKSTextTMPGUI",
+    "maxSize": 19.4
+  },
+  {
+    "source": "豪華なウサギのカチューシャx10",
+    "pathPrefix": "Controller/PresenterRoot/Shop(Clone)/View/ListRoot/ShopListView(Clone)/ShopContent/ProductListCanvas/PuroductListRoot/ProductListView/Viewport/Content/",
+    "pathSuffix": "/Background/ProductNameValueText",
+    "maxSize": 13.15
+  },
+  {
+    "source": "豪華なウサギのカチューシャx10",
+    "path": "Controller/PopupCanvasFirst/PopupShopExchangeConfirm(Clone)/Window/Body/ProductDetailRoot/ProductNameValueText",
+    "maxSize": 27.2
+  },
+  {
+    "source": "甘い幸せの魔将のピース×5",
+    "pathPrefix": "Controller/PresenterRoot/Shop(Clone)/View/ListRoot/ShopListView(Clone)/ShopContent/ProductListCanvas/PuroductListRoot/ProductListView/Viewport/Content/",
+    "pathSuffix": "/Background/ProductNameValueText",
+    "maxSize": 15.3
+  },
+  {
+    "sources": [
+      "トロピカルミエル",
+      "初日の出を迎えて"
+    ],
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/TeamTopRoot/TeamTopView(Clone)/Canvas/WindowRoot/TeamRoot/TeamArea/CharaRoot/TeamTopCharaView/",
+      "Controller/PresenterRoot/Quest(Clone)/View/TeamTopRoot/TeamTopView(Clone)/Canvas/WindowRoot/TeamRoot/TeamArea/CharaRoot/TeamTopCharaView ("
+    ],
+    "pathSuffix": "/Trigger/ElementsRoot/NameRoot/Background/NickNameText",
+    "maxSize": 15
+  },
+  {
+    "source": "瞬影トリックバニー",
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/TeamTopRoot/TeamTopView(Clone)/Canvas/WindowRoot/TeamRoot/TeamArea/CharaRoot/TeamTopCharaView/",
+      "Controller/PresenterRoot/Quest(Clone)/View/TeamTopRoot/TeamTopView(Clone)/Canvas/WindowRoot/TeamRoot/TeamArea/CharaRoot/TeamTopCharaView ("
+    ],
+    "pathSuffix": "/Trigger/ElementsRoot/NameRoot/Background/NickNameText",
+    "maxSize": 13.3
+  },
+  {
+    "source": "サウンド",
+    "path": "Controller/PopupCanvasFirst/PopupConfigView(Clone)/Window/Body/TabView/TabRoot/item1/TKSTextTMPGUI",
+    "maxSize": 21
+  },
+  {
+    "source": "グラフィック",
+    "path": "Controller/PopupCanvasFirst/PopupConfigView(Clone)/Window/Body/TabView/TabRoot/item2/TKSTextTMPGUI",
+    "maxSize": 14
+  },
+  {
+    "source": "テキスト",
+    "path": "Controller/PopupCanvasFirst/PopupConfigView(Clone)/Window/Body/TabView/TabRoot/item3/TKSTextTMPGUI",
+    "maxSize": 21
+  },
+  {
+    "source": "ステータス",
+    "path": "Controller/PresenterRoot/Chara(Clone)/View/DetailRoot/CharaDetailView(Clone)/Canvas/WindowRoot/Tab/TabRoot/item0/TKSTextTMPGUI",
+    "maxSize": 18.45
+  },
+  {
+    "source": "EXスキル強化",
+    "path": "Controller/PresenterRoot/Chara(Clone)/View/DetailRoot/CharaDetailView(Clone)/Canvas/WindowRoot/Tab/TabRoot/item2/TKSTextTMPGUI",
+    "maxSize": 14.65
+  },
+  {
+    "sources": [
+      "ウェディングアクセラレーション",
+      "グラトニースイートディザスター"
+    ],
+    "path": "Controller/PresenterRoot/Chara(Clone)/View/DetailRoot/CharaDetailView(Clone)/Canvas/WindowRoot/ExLimitRoot/Skill2/SkillNameText",
+    "maxSize": 21.75
+  },
+  {
+    "source": "グラトニースイートディザスター",
+    "path": "Controller/PresenterRoot/Chara(Clone)/View/DetailRoot/CharaDetailView(Clone)/Canvas/WindowRoot/StatusRoot/SkillGroup/ExSkillElementRoot/ExSkill2/NameText",
+    "maxSize": 16.65
+  },
+  {
+    "sources": [
+      "フォートレス・フォーメーション",
+      "クラッシュ・アンド・デストロイ"
+    ],
+    "path": "Controller/PresenterRoot/Gacha(Clone)/View/GachaUnitDetail/CharaDetailView(Clone)/Canvas/WindowRoot/StatusRoot/SkillGroup/ExSkillElementRoot/ExSkill2/NameText",
+    "maxSize": 16.65
+  },
+  {
+    "source": "ギガエクスタシーイラプション",
+    "path": "Controller/PresenterRoot/Gacha(Clone)/View/GachaUnitDetail/CharaDetailView(Clone)/Canvas/WindowRoot/StatusRoot/SkillGroup/ExSkillElementRoot/ExSkill2/NameText",
+    "maxSize": 17.85
+  },
+  {
+    "source": "イクシリオン《色欲》",
+    "paths": [
+      "Controller/PresenterRoot/Gacha(Clone)/View/GachaUnitDetail/CharaDetailView(Clone)/Canvas/CharaNameRoot/Name",
+      "Controller/PresenterRoot/PictureBook(Clone)/View/UnitProfileRoot/PictureBookUnitProfileRootView(Clone)/Canvas/CharaNameRoot_Shared/Name"
+    ],
+    "maxSize": 23.55
+  },
+  {
+    "source": "ピックアップガチャチケット【緑】<size=70%>×</size>1",
+    "path": "Controller/PresenterRoot/Quest(Clone)/View/BoxGachaRoot/BoxGachaView(Clone)/Canvas/Common/BackgroundMain/ListRoot/Scroll View/Viewport/Content/RecommendRoot/BoxGachaRecommendItem (0)/Background/ProductNameValueText",
+    "maxSize": 11.35
+  },
+  {
+    "source": "ダメージでWEAKゲージ減少(神族有利)",
+    "path": "Controller/PopupCanvasFirst/PopupSpSkillDetail(Clone)/Window/Body/SkillViewRoot/Viewport/Content/SpSkillDetailItem(Clone)/Skill_Base/WeakGaugeDecreaseConditionText/Text",
+    "maxSize": 17.75
+  },
+  {
+    "source": "ダメージでWEAKゲージ減少(炎属性有利)",
+    "path": "Controller/PopupCanvasFirst/PopupSpSkillDetail(Clone)/Window/Body/SkillViewRoot/Viewport/Content/SpSkillDetailItem(Clone)/Skill_Base/WeakGaugeDecreaseConditionText/Text",
+    "maxSize": 16.8
+  },
+  {
+    "source": "デストレントPHASE4を神族（セカンド種族含む）の星騎士を3体以上編成に入れてクリアする ※スキップ不可",
+    "pathPrefix": "Controller/PopupCanvasFirst/PopupEventMissionListView(Clone)/Window/Body/StoryListView/Viewport/Content/item",
+    "pathSuffix": "/missionName",
+    "maxSize": 18.9
+  },
+  {
+    "source": "デストレントPHASE5を神族（セカンド種族含む）の星騎士を5体以上編成に入れてクリアする ※スキップ不可",
+    "pathPrefix": "Controller/PopupCanvasFirst/PopupEventMissionListView(Clone)/Window/Body/StoryListView/Viewport/Content/item",
+    "pathSuffix": "/missionName",
+    "maxSize": 18.95
+  },
+  {
+    "source": "アクティブスキル",
+    "path": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/StatusCanvas/StatusRoot/StatusView/Info/Growth/SisterActiveRoot/Title",
+    "maxSize": 14
+  },
+  {
+    "source": "スキル合計",
+    "path": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/EffectView/effectViewLayout/SisterTeamSelectTeamEffectItemView (3)/Title",
+    "maxSize": 15
+  },
+  {
+    "source": "シスターの編成は、確定すると次の階から適用されます。",
+    "path": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionTeam/SisterExpeditionTeamListView(Clone)/Canvas/WindowRoot/SortieParts/Attention/Image/checkDetailText",
+    "maxSize": 14
+  },
+  {
+    "source": "ヴィーナス【新春】",
+    "pathPrefix": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionTeam/SisterExpeditionTeamListView(Clone)/Canvas/WindowRoot/TeamRoot/TeamArea/CharaRoot/",
+    "pathSuffix": "/bg/nameBase/NameRoot/Name",
+    "maxSize": 18.65
+  },
+  {
+    "source": "蘭美【Xmas】",
+    "pathPrefix": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionTeam/SisterExpeditionTeamListView(Clone)/Canvas/WindowRoot/TeamRoot/TeamArea/CharaRoot/",
+    "pathSuffix": "/bg/nameBase/NameRoot/Name",
+    "maxSize": 20.9
+  },
+  {
+    "sources": [
+      "ヴィーナス【新春】",
+      "ヴィーナス【神光】"
+    ],
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 14.1
+  },
+  {
+    "source": "蘭美【Xmas】",
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 19.85
+  },
+  {
+    "source": "フィオナ【魔王】",
+    "pathPrefix": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 15.85
+  },
+  {
+    "sources": [
+      "せつな【開花】",
+      "ノルトハウゼン"
+    ],
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 18.05
+  },
+  {
+    "source": "イクシリオン【チョコ】",
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 11.55
+  },
+  {
+    "source": "ヒルディオーネ【バニー】",
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 10.6
+  },
+  {
+    "sources": [
+      "クラウディア【黄昏】",
+      "ネーゼマイン【悪戯】"
+    ],
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 12.7
+  },
+  {
+    "source": "サーシャ【新春】",
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 15.85
+  },
+  {
+    "source": "イレーナ【Xmas】",
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 15.15
+  },
+  {
+    "source": "ネーゼマイン【HW】",
+    "pathPrefixes": [
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/ListCanvas/ListRoot/BackGround/SisterListView/Viewport/Content/",
+      "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/IconsRoot/"
+    ],
+    "pathSuffix": "/NameRoot/NameText",
+    "maxSize": 12.9
+  },
+  {
+    "sources": [
+      "ポラリス・アウストラリス",
+      "アディド・オーストラリス"
+    ],
+    "path": "Controller/PopupCanvasFirst/PictureBookUnitProfileCard(Clone)/Window/ProfileRoot/GuardianRoot/GuardianText",
+    "maxSize": 15.8
+  },
+  {
+    "source": "ズベン・エル・ハクラビ",
+    "path": "Controller/PopupCanvasFirst/PictureBookUnitProfileCard(Clone)/Window/ProfileRoot/GuardianRoot/GuardianText",
+    "maxSize": 17.25
+  },
+  {
+    "source": "ナターシャ【HW】",
+    "path": "Controller/PresenterRoot/PictureBook(Clone)/View/SisterProfileRoot/PictureBookSisterProfileRootView(Clone)/Canvas/SisterNameRoot/NameRoot/Name",
+    "maxSize": 25.95,
+    "badgeVisibleMaxSize": 21.65
+  },
+  {
+    "source": "リィベル【中華】",
+    "paths": [
+      "Controller/PresenterRoot/PictureBook(Clone)/View/SisterProfileRoot/PictureBookSisterProfileRootView(Clone)/Canvas/SisterNameRoot/NameRoot/Name",
+      "Controller/PresenterRoot/Chara(Clone)/View/SisterStatusRoot/SisterDetailView(Clone)/Canvas/SisterNameRoot/NameRoot/Name"
+    ],
+    "maxSize": 0,
+    "badgeVisibleMaxSize": 24
+  },
+  {
+    "source": "ウィステリア【怠惰】",
+    "paths": [
+      "Controller/PresenterRoot/PictureBook(Clone)/View/SisterProfileRoot/PictureBookSisterProfileRootView(Clone)/Canvas/SisterNameRoot/NameRoot/Name",
+      "Controller/PresenterRoot/Shop(Clone)/View/SisterDetailRoot/SisterDetailView(Clone)/Canvas/SisterNameRoot/NameRoot/Name",
+      "Controller/PresenterRoot/Chara(Clone)/View/SisterStatusRoot/SisterDetailView(Clone)/Canvas/SisterNameRoot/NameRoot/Name"
+    ],
+    "maxSize": 23,
+    "badgeVisibleMaxSize": 19.2
+  },
+  {
+    "sources": [
+      "選択した編成プリセットを現在のチームに反映しますか？",
+      "編成プリセットを現在のチームで上書き保存しますか？"
+    ],
+    "path": "Controller/PopupCanvasFirst/PopupExFinisTeamUseView(Clone)/Window/ConfirmationText",
+    "maxSize": 18
+  },
+  {
+    "source": "敵単体に<color=#16C97B>127</color>％×2回のダメージ/自身の左1レーンにいる味方のEX消費量7減少（EXスキル1回発動まで）/自身の右1レーンにいる味方のクリティカル<color=#16C97B>11</color>％加算（20CT）/自身の左右1レーンにいる味方のノーツを2～3前方に移動/雷属性の味方を3体以上編成している時、自身のEX上昇を<color=#16C97B>22</color>アップ（25CT）",
+    "path": "Controller/PresenterRoot/Chara(Clone)/View/DetailRoot/CharaDetailView(Clone)/Canvas/WindowRoot/ExLimitRoot/Skill1/SkilDetailRoot/Viewport/SkilDetailText",
+    "maxSize": 17.95
+  },
+  {
+    "source": "トワ先生の白いリボンローズ",
+    "pathPrefix": "Controller/PresenterRoot/Shop(Clone)/View/ListRoot/ShopListView(Clone)/ShopContent/ProductListCanvas/PuroductListRoot/ProductListView/Viewport/Content/",
+    "pathSuffix": "/Background/ProductNameValueText",
+    "maxSize": 14.9
+  },
+  {
+    "source": "ラクシャのパンプキンリボン",
+    "pathPrefix": "Controller/PresenterRoot/Shop(Clone)/View/ListRoot/ShopListView(Clone)/ShopContent/ProductListCanvas/PuroductListRoot/ProductListView/Viewport/Content/",
+    "pathSuffix": "/Background/ProductNameValueText",
+    "maxSize": 14.9
+  },
+  {
+    "source": "ベアトリスのストライプリボン",
+    "pathPrefix": "Controller/PresenterRoot/Shop(Clone)/View/ListRoot/ShopListView(Clone)/ShopContent/ProductListCanvas/PuroductListRoot/ProductListView/Viewport/Content/",
+    "pathSuffix": "/Background/ProductNameValueText",
+    "maxSize": 13.85
+  },
+  {
+    "source": "マハムートのクリスマスミニハット",
+    "pathPrefix": "Controller/PresenterRoot/Shop(Clone)/View/ListRoot/ShopListView(Clone)/ShopContent/ProductListCanvas/PuroductListRoot/ProductListView/Viewport/Content/",
+    "pathSuffix": "/Background/ProductNameValueText",
+    "maxSize": 12.1
+  },
+  {
+    "source": "イクシリオンのフリルチョーカー",
+    "pathPrefix": "Controller/PresenterRoot/Shop(Clone)/View/ListRoot/ShopListView(Clone)/ShopContent/ProductListCanvas/PuroductListRoot/ProductListView/Viewport/Content/",
+    "pathSuffix": "/Background/ProductNameValueText",
+    "maxSize": 12.9
+  },
+  {
+    "sources": [
+      "ネーゼマイン《悪戯》",
+      "イクシリオン《色欲》"
+    ],
+    "pathPrefix": "Controller/PresenterRoot/PictureBook(Clone)/View/UnitRoot/PictureBookUnitTopView(Clone)/Canvas/CharaRoot/UnitRoot/Scroll View/Viewport/Content/",
+    "pathSuffix": "/IconRoot/CommonIconTall/ElementsRoot/NameRoot/Background/NameText",
+    "maxSize": 16.65
+  },
+  {
+    "source": "夏に咲く二千本桜",
+    "pathPrefix": "Controller/PresenterRoot/PictureBook(Clone)/View/UnitRoot/PictureBookUnitTopView(Clone)/Canvas/CharaRoot/UnitRoot/Scroll View/Viewport/Content/",
+    "pathSuffix": "/IconRoot/CommonIconTall/ElementsRoot/NameRoot/Background/NickNameText",
+    "maxSize": 18,
+    "characterSpacing": -6.25
+  },
+  {
+    "source": "ルルカ【Xmas】",
+    "paths": [
+      "Controller/PresenterRoot/PictureBook(Clone)/View/SisterProfileRoot/PictureBookSisterProfileRootView(Clone)/Canvas/SisterNameRoot/NameRoot/Name",
+      "Controller/PresenterRoot/Chara(Clone)/View/SisterStatusRoot/SisterDetailView(Clone)/Canvas/SisterNameRoot/NameRoot/Name"
+    ],
+    "maxSize": 0,
+    "badgeVisibleMaxSize": 25.55
+  }
+]

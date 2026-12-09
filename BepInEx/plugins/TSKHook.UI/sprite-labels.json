@@ -1,415 +1,146 @@
 {
+  "025_01": {
+    "replacement": "sprites/025_01.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
   "btn_mission": {
-    "text": "任務",
-    "x": 0.0,
-    "y": 0.09,
-    "width": 1.0,
-    "height": 0.29,
-    "background": "#FFFFFFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_mission.png"
   },
   "btn_information": {
-    "text": "公告",
-    "x": 0.0,
-    "y": 0.075,
-    "width": 1.0,
-    "height": 0.31,
-    "background": "#FFFFFFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_information.png"
   },
   "btn_present": {
-    "text": "禮物",
-    "x": 0.0,
-    "y": 0.075,
-    "width": 1.0,
-    "height": 0.31,
-    "background": "#FFFFFFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_present.png"
   },
   "btn_home": {
-    "text": "主頁",
-    "x": 0.42,
-    "y": 0.23,
-    "width": 0.43,
-    "height": 0.51,
-    "background": "#EDF5FFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_home.png"
   },
   "btn_home_on": {
-    "text": "主頁",
-    "x": 0.42,
-    "y": 0.23,
-    "width": 0.43,
-    "height": 0.51,
-    "background": "#FFAC29FF",
-    "color": "#FFFFFFFF",
     "replacement": "sprites/btn_home_on.png"
   },
   "btn_quest": {
-    "text": "出擊",
-    "x": 0.4,
-    "y": 0.23,
-    "width": 0.52,
-    "height": 0.51,
-    "background": "#EDF5FFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_quest.png"
   },
   "btn_quest_on": {
-    "text": "出擊",
-    "x": 0.4,
-    "y": 0.23,
-    "width": 0.52,
-    "height": 0.51,
-    "background": "#FFAC29FF",
-    "color": "#FFFFFFFF",
     "replacement": "sprites/btn_quest_on.png"
   },
   "btn_story": {
-    "text": "劇情",
-    "x": 0.33,
-    "y": 0.23,
-    "width": 0.64,
-    "height": 0.51,
-    "background": "#EDF5FFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_story.png"
   },
   "btn_story_on": {
-    "text": "劇情",
-    "x": 0.33,
-    "y": 0.23,
-    "width": 0.64,
-    "height": 0.51,
-    "background": "#FFAC29FF",
-    "color": "#FFFFFFFF",
     "replacement": "sprites/btn_story_on.png"
   },
   "btn_gacha": {
-    "text": "轉蛋",
-    "x": 0.43,
-    "y": 0.23,
-    "width": 0.43,
-    "height": 0.51,
-    "background": "#EDF5FFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_gacha.png"
   },
   "btn_gacha_on": {
-    "text": "轉蛋",
-    "x": 0.43,
-    "y": 0.23,
-    "width": 0.43,
-    "height": 0.51,
-    "background": "#FFAC29FF",
-    "color": "#FFFFFFFF",
     "replacement": "sprites/btn_gacha_on.png"
   },
   "btn_shop": {
-    "text": "商店",
-    "x": 0.36,
-    "y": 0.23,
-    "width": 0.55,
-    "height": 0.51,
-    "background": "#EDF5FFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_shop.png"
   },
   "btn_shop_on": {
-    "text": "商店",
-    "x": 0.36,
-    "y": 0.23,
-    "width": 0.55,
-    "height": 0.51,
-    "background": "#FFAC29FF",
-    "color": "#FFFFFFFF",
     "replacement": "sprites/btn_shop_on.png"
   },
   "filter_off": {
-    "text": "未篩選",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 1,
-    "background": "#EDF5FFFF",
-    "color": "#60718BFF",
     "replacement": "sprites/filter_off.png"
   },
   "filter_on": {
-    "text": "已篩選",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 1,
-    "background": "#08264FFF",
-    "color": "#FFEF00FF",
     "replacement": "sprites/filter_on.png"
   },
   "filter_off2": {
-    "text": "關",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 1,
-    "background": "#EDF5FFFF",
-    "color": "#8FA4B7FF",
     "replacement": "sprites/filter_off2.png"
   },
   "filter_on2": {
-    "text": "開",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 1,
-    "background": "#08264FFF",
-    "color": "#FFEF00FF",
     "replacement": "sprites/filter_on2.png"
   },
   "btn_home_menu": {
-    "text": "選單",
-    "x": 0.365079,
-    "y": 0.194444,
-    "width": 0.555556,
-    "height": 0.611111,
-    "background": "#082842FF",
-    "color": "#FFFFFFFF",
     "replacement": "sprites/btn_home_menu.png"
   },
   "btn_season_pass": {
-    "text": "賽季通行證",
-    "x": 0.02,
-    "y": 0.02,
-    "width": 0.96,
-    "height": 0.235,
-    "background": "#FFFFFFFF",
-    "color": "#47558FFF",
     "replacement": "sprites/btn_season_pass.png"
   },
   "btn_campaign_SkeletonData": {
-    "replacement": "sprites/btn_campaign.png",
-    "text": "活動舉辦中"
+    "replacement": "sprites/btn_campaign.png"
   },
   "tab_hard": {
-    "text": "困難",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 1,
-    "background": "#FD3E3EFF",
-    "color": "#FFFFFFFF",
     "replacement": "sprites/tab_hard.png"
   },
   "tab_normal": {
-    "text": "普通",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 1,
-    "background": "#5B68DDFF",
-    "color": "#FFFFFFFF",
     "replacement": "sprites/tab_normal.png"
   },
   "btn_quest_plate_enchantment": {
-    "text": "附魔素材關卡",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#C2F3FFFF",
-    "color": "#2E4E86FF",
     "replacement": "sprites/btn_quest_plate_enchantment.png"
   },
   "btn_quest_plate_equipment": {
-    "text": "裝備強化素材關卡",
-    "x": 0.257576,
-    "y": 0.285714,
-    "width": 0.725758,
-    "height": 0.43609,
-    "background": "#C2F3FFFF",
-    "color": "#2E4E86FF",
     "replacement": "sprites/btn_quest_plate_equipment.png"
   },
   "btn_quest_plate_skill": {
-    "text": "技能強化素材關卡",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#C2F3FFFF",
-    "color": "#2E4E86FF",
     "replacement": "sprites/btn_quest_plate_skill.png"
   },
   "btn_quest_plate_skip_B": {
-    "text": "聯合演習全部掃蕩",
-    "x": 0.228788,
-    "y": 0.285714,
-    "width": 0.754545,
-    "height": 0.43609,
-    "background": "#FFBCD9FF",
-    "color": "#2E4E86FF",
     "replacement": "sprites/btn_quest_plate_skip_B.png"
   },
   "btn_quest_plate_upper limit": {
-    "text": "上限解放素材關卡",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#C2F3FFFF",
-    "color": "#2E4E86FF",
     "replacement": "sprites/btn_quest_plate_upper limit.png"
   },
   "btn_finis01_SkeletonData": {
-    "replacement": "sprites/btn_finis01.png",
-    "text": "新月之塔"
+    "replacement": "sprites/btn_finis01.png"
   },
   "btn_finis02_SkeletonData": {
-    "replacement": "sprites/btn_finis02.png",
-    "text": "炎帝之塔"
+    "replacement": "sprites/btn_finis02.png"
   },
   "btn_finis03_SkeletonData": {
-    "replacement": "sprites/btn_finis03.png",
-    "text": "水神之塔"
+    "replacement": "sprites/btn_finis03.png"
   },
   "btn_finis04_SkeletonData": {
-    "replacement": "sprites/btn_finis04.png",
-    "text": "雷鳴之塔"
+    "replacement": "sprites/btn_finis04.png"
   },
   "btn_finis05_SkeletonData": {
-    "replacement": "sprites/btn_finis05.png",
-    "text": "光輝之塔"
+    "replacement": "sprites/btn_finis05.png"
   },
   "btn_finis06_SkeletonData": {
-    "replacement": "sprites/btn_finis06.png",
-    "text": "常闇之塔"
+    "replacement": "sprites/btn_finis06.png"
   },
   "btn_quest_plate_tellus": {
-    "text": "特爾斯獲取關卡",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#C2F3FFFF",
-    "color": "#2E4E86FF",
     "replacement": "sprites/btn_quest_plate_tellus.png"
   },
   "btn_quest_plate_exp_point": {
-    "text": "經驗值關卡",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#C2F3FFFF",
-    "color": "#2E4E86FF",
     "replacement": "sprites/btn_quest_plate_exp_point.png"
   },
   "btn_quest_plate_skip_A": {
-    "text": "巡邏全部掃蕩",
-    "x": 0.212121,
-    "y": 0.285714,
-    "width": 0.771212,
-    "height": 0.43609,
-    "background": "#FFBCD9FF",
-    "color": "#2E4E86FF",
     "replacement": "sprites/btn_quest_plate_skip_A.png"
   },
   "btn_quest_plate_upper limit_darkness": {
-    "text": "上限解放素材【闇】",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#DEC2FFFF",
-    "color": "#602087FF",
     "replacement": "sprites/btn_quest_plate_upper limit_darkness.png"
   },
   "btn_quest_plate_upper limit_flame": {
-    "text": "上限解放素材【火】",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#FFBCB7FF",
-    "color": "#BA2030FF",
     "replacement": "sprites/btn_quest_plate_upper limit_flame.png"
   },
   "btn_quest_plate_upper limit_light": {
-    "text": "上限解放素材【光】",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#FFFEB0FF",
-    "color": "#777428FF",
     "replacement": "sprites/btn_quest_plate_upper limit_light.png"
   },
   "btn_quest_plate_upper limit_thunder": {
-    "text": "上限解放素材【雷】",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#BDFFCBFF",
-    "color": "#26713BFF",
     "replacement": "sprites/btn_quest_plate_upper limit_thunder.png"
   },
   "btn_quest_plate_upper limit_water": {
-    "text": "上限解放素材【水】",
-    "x": 0.248485,
-    "y": 0.285714,
-    "width": 0.734848,
-    "height": 0.43609,
-    "background": "#C1DBFFFF",
-    "color": "#203CADFF",
     "replacement": "sprites/btn_quest_plate_upper limit_water.png"
   },
   "btn_event_gacha": {
-    "text": "活動\n轉蛋",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 0.458333,
-    "background": "#FFFFFFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_event_gacha.png"
   },
   "btn_event_story": {
-    "text": "活動\n劇情",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 0.458333,
-    "background": "#FFFFFFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_event_story.png"
   },
   "btn_event_change": {
-    "text": "活動\n兌換所",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 0.458333,
-    "background": "#FFFFFFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_event_change.png"
   },
   "btn_event_mission": {
-    "text": "活動\n任務",
-    "x": 0,
-    "y": 0,
-    "width": 1,
-    "height": 0.458333,
-    "background": "#FFFFFFFF",
-    "color": "#4F609AFF",
     "replacement": "sprites/btn_event_mission.png"
   },
   "btn_chara_picturebook_SkeletonData": {
     "replacement": "sprites/btn_chara_picturebook.png",
-    "text": "星騎士／\nsister圖鑑",
     "clipVertices": [
       -102.8262,
       -205.1779,
@@ -725,7 +456,6 @@
   },
   "btn_album_picturebook_SkeletonData": {
     "replacement": "sprites/btn_album_picturebook.png",
-    "text": "回憶相簿",
     "clipVertices": [
       -95.0,
       -95.8319,
@@ -863,7 +593,6 @@
   },
   "btn_search_SkeletonData": {
     "replacement": "sprites/btn_search.png",
-    "text": "巡邏",
     "clipVertices": [
       -49.0,
       0.5,
@@ -979,7 +708,6 @@
   },
   "btn_quest_event_SkeletonData": {
     "replacement": "sprites/btn_quest_event.png",
-    "text": "活動",
     "clipVertices": [
       -51.0,
       -69.0,
@@ -1093,7 +821,6 @@
   },
   "btn_finis_SkeletonData": {
     "replacement": "sprites/btn_finis.png",
-    "text": "菲尼斯之塔",
     "clipVertices": [
       108.5,
       -66.5,
@@ -1322,12 +1049,10 @@
     ]
   },
   "028_01": {
-    "text": "持有道具操作提示",
     "replacement": "sprites/028_01.png"
   },
   "btn_mainstory_SkeletonData": {
     "replacement": "sprites/btn_mainstory.png",
-    "text": "主線劇情",
     "clipVertices": [
       -88.6714,
       -218.3182,
@@ -1463,7 +1188,6 @@
   },
   "btn_charastory_SkeletonData": {
     "replacement": "sprites/btn_charastory.png",
-    "text": "星騎士劇情",
     "clipVertices": [
       -107.0,
       -98.5,
@@ -1593,7 +1317,6 @@
   },
   "btn_eventstory_SkeletonData": {
     "replacement": "sprites/btn_eventstory.png",
-    "text": "活動劇情\n檔案",
     "clipVertices": [
       -98.1147,
       -72.8079,
@@ -1751,7 +1474,6 @@
   },
   "btn_1st_story_side_SkeletonData": {
     "replacement": "sprites/btn_1st_story_side.png",
-    "text": "第1部\n支線劇情",
     "clipVertices": [
       -93.7009,
       -18.3419,
@@ -2148,48 +1870,37 @@
     ]
   },
   "btn_2nd_story_SkeletonData": {
-    "replacement": "sprites/btn_2nd_story.png",
-    "text": "極星學園篇 第2部"
+    "replacement": "sprites/btn_2nd_story.png"
   },
   "btn_1st_story_s_SkeletonData": {
-    "replacement": "sprites/btn_1st_story_s.png",
-    "text": "魔王覺醒篇 第1部"
+    "replacement": "sprites/btn_1st_story_s.png"
   },
   "015_01": {
-    "replacement": "sprites/015_01.png",
-    "text": "出擊操作提示"
+    "replacement": "sprites/015_01.png"
   },
   "026_01": {
-    "replacement": "sprites/026_01.png",
-    "text": "任務操作提示1"
+    "replacement": "sprites/026_01.png"
   },
   "026_02": {
-    "replacement": "sprites/026_02.png",
-    "text": "任務操作提示2"
+    "replacement": "sprites/026_02.png"
   },
   "042_01": {
-    "text": "里菲尼斯之塔操作提示",
     "replacement": "sprites/042_01.png"
   },
   "021_02": {
-    "replacement": "sprites/021_02.png",
-    "text": "菲尼斯之塔操作提示2"
+    "replacement": "sprites/021_02.png"
   },
   "063_01": {
-    "replacement": "sprites/063_01.png",
-    "text": "傷害挑戰操作提示"
+    "replacement": "sprites/063_01.png"
   },
   "023_01": {
-    "replacement": "sprites/023_01.png",
-    "text": "劇情操作提示"
+    "replacement": "sprites/023_01.png"
   },
   "021_01": {
-    "replacement": "sprites/021_01.png",
-    "text": "菲尼斯之塔操作提示1"
+    "replacement": "sprites/021_01.png"
   },
   "btn_chara2_SkeletonData": {
     "replacement": "sprites/btn_chara2_atlas.png",
-    "text": "星騎士／sister強化",
     "clipVertices": [
       132.6738,
       -152.7094,
@@ -2441,7 +2152,6 @@
   },
   "btn_team_SkeletonData": {
     "replacement": "sprites/btn_team_atlas.png",
-    "text": "隊伍編成",
     "clipVertices": [
       -86.3262,
       -187.1779,
@@ -2614,101 +2324,77 @@
     ]
   },
   "btn_event_challenge_SkeletonData": {
-    "text": "挑戰",
     "replacement": "sprites/btn_event_challenge.png"
   },
   "btn_event_challenge3_SkeletonData": {
-    "text": "挑戰",
     "replacement": "sprites/btn_event_challenge3.png"
   },
   "acquisition_stamp": {
-    "text": "已獲得",
     "replacement": "sprites/acquisition_stamp.png"
   },
   "mark_mutual_follow": {
-    "text": "互相追蹤",
     "replacement": "sprites/mark_mutual_follow.png"
   },
   "login_title_other_0001": {
-    "text": "登入獎勵",
     "replacement": "sprites/login_title_other_0001.png"
   },
   "btn_event_damachalle_off": {
-    "text": "一般模式",
     "replacement": "sprites/btn_event_damachalle_off.png"
   },
   "btn_event_damachalle_on": {
-    "text": "傷害挑戰",
     "replacement": "sprites/btn_event_damachalle_on.png"
   },
   "category_battle": {
-    "text": "戰鬥",
     "replacement": "sprites/category_battle.png"
   },
   "btn_trophy": {
-    "replacement": "sprites/btn_trophy.png",
-    "text": "獎盃一覽"
+    "replacement": "sprites/btn_trophy.png"
   },
   "icon_base_random": {
     "replacement": "sprites/icon_base_random.png",
-    "text": "隨機",
     "sourceWidth": 128,
     "sourceHeight": 128
   },
   "btn_adv_log": {
-    "text": "紀錄",
     "replacement": "sprites/btn_adv_log.png"
   },
   "btn_adv_skip": {
-    "text": "跳過",
     "replacement": "sprites/btn_adv_skip.png"
   },
   "btn_adv_hidden": {
-    "text": "隱藏",
     "replacement": "sprites/btn_adv_hidden.png"
   },
   "btn_adv_speed_off": {
-    "text": "快轉",
     "replacement": "sprites/btn_adv_speed_off.png"
   },
   "btn_adv_speed_on": {
-    "text": "快轉",
     "replacement": "sprites/btn_adv_speed_on.png"
   },
   "command_tap": {
-    "text": "點擊繼續",
     "replacement": "sprites/command_tap.png"
   },
   "btn_attack": {
-    "text": "攻擊",
     "replacement": "sprites/btn_attack.png"
   },
   "btn_charge": {
-    "text": "蓄力",
     "replacement": "sprites/btn_charge.png"
   },
   "btn_unison": {
-    "text": "聯合",
     "replacement": "sprites/btn_unison.png"
   },
   "get_rank_god": {
-    "text": "G評級",
     "replacement": "sprites/get_rank_god.png"
   },
   "recommended_window": {
-    "text": "阿妮瑪的推薦",
     "replacement": "sprites/recommended_window.png"
   },
   "window_stampcard": {
-    "text": "轉蛋集章卡 收集好開心！",
     "replacement": "sprites/window_stampcard.png"
   },
   "btn_stampcard": {
-    "text": "集章卡",
     "replacement": "sprites/btn_stampcard.png"
   },
   "icon_gacha": {
-    "text": "開放中 轉蛋",
     "replacement": "sprites/icon_gacha.png",
     "sourceWidth": 76,
     "sourceHeight": 72
@@ -2725,141 +2411,108 @@
     "sourceHeight": 56
   },
   "icon_scene_chara": {
-    "text": "情境星騎士",
     "replacement": "sprites/icon_scene_chara.png"
   },
   "004_01": {
-    "text": "星騎士強化 能力值",
     "replacement": "sprites/004_01.png"
   },
   "005_01": {
-    "text": "星騎士強化 LV強化",
     "replacement": "sprites/005_01.png"
   },
   "006_01": {
-    "text": "星騎士強化 EX技能強化",
     "replacement": "sprites/006_01.png"
   },
   "007_01": {
-    "text": "星騎士強化 上限解放",
     "replacement": "sprites/007_01.png"
   },
   "008_01": {
-    "text": "星騎士強化 限界突破",
     "replacement": "sprites/008_01.png"
   },
   "008_02": {
-    "text": "星騎士強化 限界突破",
     "replacement": "sprites/008_02.png"
   },
   "008_03": {
-    "text": "星騎士強化 核心LV強化",
     "replacement": "sprites/008_03.png"
   },
   "009_01": {
-    "text": "星騎士強化 裝備",
     "replacement": "sprites/009_01.png"
   },
   "010_01": {
-    "text": "星騎士強化 親愛度",
     "replacement": "sprites/010_01.png"
   },
   "btn_adv_reset": {
-    "text": "重設",
     "replacement": "sprites/btn_adv_reset.png"
   },
   "btn_face_02": {
-    "text": "憤怒",
     "replacement": "sprites/btn_face_02.png"
   },
   "btn_face_02_ON": {
-    "text": "憤怒",
     "replacement": "sprites/btn_face_02_ON.png"
   },
   "btn_face_03": {
-    "text": "悲傷",
     "replacement": "sprites/btn_face_03.png"
   },
   "btn_face_03_ON": {
-    "text": "悲傷",
     "replacement": "sprites/btn_face_03_ON.png"
   },
   "btn_face_04": {
-    "text": "喜悅",
     "replacement": "sprites/btn_face_04.png"
   },
   "btn_face_04_ON": {
-    "text": "喜悅",
     "replacement": "sprites/btn_face_04_ON.png"
   },
   "btn_face_05": {
-    "text": "害羞",
     "replacement": "sprites/btn_face_05.png"
   },
   "btn_face_05_ON": {
-    "text": "害羞",
     "replacement": "sprites/btn_face_05_ON.png"
   },
   "btn_face_06": {
-    "text": "閉眼",
     "replacement": "sprites/btn_face_06.png"
   },
   "btn_face_06_ON": {
-    "text": "閉眼",
     "replacement": "sprites/btn_face_06_ON.png"
   },
   "btn_face_07": {
-    "text": "攻擊",
     "replacement": "sprites/btn_face_07.png"
   },
   "btn_face_07_ON": {
-    "text": "攻擊",
     "replacement": "sprites/btn_face_07_ON.png"
   },
   "btn_face_08": {
-    "text": "受傷",
     "replacement": "sprites/btn_face_08.png"
   },
   "btn_face_08_ON": {
-    "text": "受傷",
     "replacement": "sprites/btn_face_08_ON.png"
   },
   "login_title_event_3042": {
-    "text": "九淨家的新人女僕報到！～登入獎勵～",
     "replacement": "sprites/login_title_event_3042.png"
   },
   "category_h": {
-    "text": "H劇情",
     "replacement": "sprites/category_h.png"
   },
   "gauge_name_enemy_04": {
-    "text": "剩餘數量",
     "replacement": "sprites/gauge_name_enemy_04.png"
   },
   "fieldeffect_title": {
-    "text": "場地效果",
     "replacement": "sprites/fieldeffect_title.png"
   },
   "btn_exchange_ver2": {
-    "text": "兌換所",
     "replacement": "sprites/btn_exchange_ver2.png",
     "sourceWidth": 372,
     "sourceHeight": 185
   },
   "icon_1st_treasure": {
-    "text": "首次",
     "replacement": "sprites/icon_1st_treasure.png",
     "sourceWidth": 60,
     "sourceHeight": 50
   },
   "icon_recommendation": {
-    "text": "推薦",
     "replacement": "sprites/icon_recommendation.png",
     "sourceWidth": 108,
     "sourceHeight": 84
   },
   "btn_exchange_SkeletonData": {
-    "text": "兌換所",
     "replacement": "sprites/btn_exchange.png",
     "clipVertices": [
       -74.128,
@@ -3229,7 +2882,6 @@
     ]
   },
   "btn_2nd_story_side_SkeletonData": {
-    "text": "第2部\n支線劇情",
     "replacement": "sprites/btn_2nd_story_side.png",
     "clipVertices": [
       -103.7009,
@@ -3437,65 +3089,54 @@
   "061_01": {
     "replacement": "sprites/061_01.png",
     "sourceWidth": 1024,
-    "sourceHeight": 1024,
-    "text": "傷害挑戰操作提示"
+    "sourceHeight": 1024
   },
   "035_01": {
     "replacement": "sprites/035_01.png",
     "sourceWidth": 1024,
-    "sourceHeight": 1024,
-    "text": "箱型轉蛋操作提示"
+    "sourceHeight": 1024
   },
   "032_03": {
     "replacement": "sprites/032_03.png",
     "sourceWidth": 1024,
-    "sourceHeight": 1024,
-    "text": "討伐活動強化教學"
+    "sourceHeight": 1024
   },
   "032_05": {
     "replacement": "sprites/032_05.png",
     "sourceWidth": 1024,
-    "sourceHeight": 1024,
-    "text": "討伐活動模式切換教學"
+    "sourceHeight": 1024
   },
   "032_01": {
     "replacement": "sprites/032_01.png",
     "sourceWidth": 1024,
-    "sourceHeight": 1024,
-    "text": "討伐活動基本教學"
+    "sourceHeight": 1024
   },
   "032_02": {
     "replacement": "sprites/032_02.png",
     "sourceWidth": 1024,
-    "sourceHeight": 1024,
-    "text": "討伐獎章兌換教學"
+    "sourceHeight": 1024
   },
   "skill_ef_339": {
-    "text": "EX上升提升",
     "replacement": "sprites/skill_ef_339.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_302": {
-    "text": "行動CT提升",
     "replacement": "sprites/skill_ef_302.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_420": {
-    "text": "傷害增加",
     "replacement": "sprites/skill_ef_420.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_325": {
-    "text": "ATK提升",
     "replacement": "sprites/skill_ef_325.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_300": {
-    "text": "ATK提升",
     "replacement": "sprites/skill_ef_300.png",
     "sourceWidth": 433,
     "sourceHeight": 74
@@ -3516,100 +3157,82 @@
     "sourceHeight": 1024
   },
   "skill_ef_335": {
-    "text": "蓄力",
     "replacement": "sprites/skill_ef_335.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_362": {
-    "text": "ATK提升",
     "replacement": "sprites/skill_ef_362.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_30010": {
-    "text": "暴擊傷害提升",
     "replacement": "sprites/skill_ef_30010.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_426": {
-    "text": "傷害增加",
     "replacement": "sprites/skill_ef_426.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_357": {
-    "text": "暴擊傷害提升",
     "replacement": "sprites/skill_ef_357.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_30011": {
-    "text": "屬性計數增加",
     "replacement": "sprites/skill_ef_30011.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_301": {
-    "text": "暴擊率提升",
     "replacement": "sprites/skill_ef_301.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_404": {
-    "text": "傷害增加",
     "replacement": "sprites/skill_ef_404.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_417": {
-    "text": "弱點屬性",
     "replacement": "sprites/skill_ef_417.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_338": {
-    "text": "EX消耗減少",
     "replacement": "sprites/skill_ef_338.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_30050": {
-    "text": "EX消耗減少",
     "replacement": "sprites/skill_ef_30050.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "skill_ef_200": {
-    "text": "擊退",
     "replacement": "sprites/skill_ef_200.png",
     "sourceWidth": 433,
     "sourceHeight": 74
   },
   "002_01": {
-    "replacement": "sprites/002_01.png",
-    "text": "隊伍編成操作提示1"
+    "replacement": "sprites/002_01.png"
   },
   "002_02": {
-    "replacement": "sprites/002_02.png",
-    "text": "隊伍編成操作提示2"
+    "replacement": "sprites/002_02.png"
   },
   "002_03": {
-    "replacement": "sprites/002_03.png",
-    "text": "隊伍編成操作提示3"
+    "replacement": "sprites/002_03.png"
   },
   "071_01": {
-    "replacement": "sprites/071_01.png",
-    "text": "sister遠征操作提示1"
+    "replacement": "sprites/071_01.png"
   },
   "071_02": {
-    "replacement": "sprites/071_02.png",
-    "text": "sister遠征操作提示2"
+    "replacement": "sprites/071_02.png"
   },
   "071_03": {
-    "replacement": "sprites/071_03.png",
-    "text": "sister遠征操作提示3"
+    "replacement": "sprites/071_03.png"
   },
   "022_01": {
     "replacement": "sprites/022_01.png"
@@ -3639,19 +3262,15 @@
     "imagePathPrefix": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionTop/SisterExpeditionTopView(Clone)/ListCanvas/CharaAction/"
   },
   "btn_business_card": {
-    "text": "名片編輯",
     "replacement": "sprites/btn_business_card.png"
   },
   "074_01": {
-    "replacement": "sprites/074_01.png",
-    "text": "劇情活動玩法說明1"
+    "replacement": "sprites/074_01.png"
   },
   "074_02": {
-    "replacement": "sprites/074_02.png",
-    "text": "劇情活動玩法說明2"
+    "replacement": "sprites/074_02.png"
   },
   "074_03": {
-    "replacement": "sprites/074_03.png",
-    "text": "劇情活動玩法說明3"
+    "replacement": "sprites/074_03.png"
   }
 }
