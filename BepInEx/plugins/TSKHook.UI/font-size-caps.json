@@ -453,5 +453,15 @@
     ],
     "maxSize": 0,
     "badgeVisibleMaxSize": 25.55
+  },
+  {
+    "source": "コラプサー",
+    "path": "Controller/PopupCanvasFirst/PictureBookUnitProfileCard(Clone)/Window/ProfileRoot/AffiliationRoot/Root/Data/AffiliationText",
+    "maxSize": 16.2
+  },
+  {
+    "source": "魔族または雷属性 / 範囲攻撃",
+    "path": "Controller/PopupCanvasFirst/PopupSpEnemyDetail(Clone)/Window/Body/SpSkillGroup/SkillOnly/SkillViewRoot/Viewport/Content/PopupSpEnemyDetailSkillView(Clone)/bg/advantageText/TKSTextTMPGUI",
+    "maxSize": 16.65
   }
 ]

@@ -155,6 +155,7 @@ $tskRetiredShopSprites = @(
     'event_logo_2046.png',
     'event_logo_8200.png',
     'event_logo_3042.png',
+    'login_title_event_3042.png',
     'm_event_3040.png',
     'm_event_8200.png',
     'm_event_7000.png',
