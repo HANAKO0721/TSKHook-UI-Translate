@@ -3,7 +3,6 @@
 > 《Twinkle Star Knights》（闪耀星骑士，DMM Windows 版）的 BepInEx IL2CPP 界面汉化扩展。
 
 **本扩展在上游 [TSKModding/TSKHook](https://github.com/TSKModding/TSKHook) (v1.1.6, GPL-2.0) 的基础上运行**，使用独立的 `TSKHook.UI.dll`，为菜单、角色与装备资料、任务、商店、抽卡详情等界面补充汉化，并修复已确认的切页与资源释放问题。感谢原作者与社区提供的框架、在线词典与灵感
-注：此插件完全由GPT-6 Astra进行开发并上传无人工，有任何疑问请直接去问ai
 ---
 
 ## ✨ 主要功能
