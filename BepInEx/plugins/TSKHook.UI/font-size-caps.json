@@ -28,14 +28,6 @@
     "maxSize": 15.2
   },
   {
-    "source": "ディフェンス",
-    "paths": [
-      "Controller/PresenterRoot/PictureBook(Clone)/View/UnitProfileRoot/PictureBookUnitProfileRootView(Clone)/Canvas/CharaNameRoot_Shared/TypeRoot/typeBg/type_panel/TKSTextTMPGUI",
-      "Controller/PresenterRoot/Gacha(Clone)/View/GachaUnitDetail/CharaDetailView(Clone)/Canvas/CharaNameRoot/TypeRoot/typeBg/type_panel/TKSTextTMPGUI"
-    ],
-    "maxSize": 15.2
-  },
-  {
     "source": "[星降らしの魔法使い]ノルトハウゼン装飾品",
     "path": "Controller/PresenterRoot/PictureBook(Clone)/View/EquipRoot/PictureBookEquipView(Clone)/StatusCanvas/StatusRoot/StatusView/Info/TypeTextRoot/part",
     "maxSize": 16.55
@@ -140,31 +132,6 @@
     "maxSize": 13.3
   },
   {
-    "source": "サウンド",
-    "path": "Controller/PopupCanvasFirst/PopupConfigView(Clone)/Window/Body/TabView/TabRoot/item1/TKSTextTMPGUI",
-    "maxSize": 21
-  },
-  {
-    "source": "グラフィック",
-    "path": "Controller/PopupCanvasFirst/PopupConfigView(Clone)/Window/Body/TabView/TabRoot/item2/TKSTextTMPGUI",
-    "maxSize": 14
-  },
-  {
-    "source": "テキスト",
-    "path": "Controller/PopupCanvasFirst/PopupConfigView(Clone)/Window/Body/TabView/TabRoot/item3/TKSTextTMPGUI",
-    "maxSize": 21
-  },
-  {
-    "source": "ステータス",
-    "path": "Controller/PresenterRoot/Chara(Clone)/View/DetailRoot/CharaDetailView(Clone)/Canvas/WindowRoot/Tab/TabRoot/item0/TKSTextTMPGUI",
-    "maxSize": 18.45
-  },
-  {
-    "source": "EXスキル強化",
-    "path": "Controller/PresenterRoot/Chara(Clone)/View/DetailRoot/CharaDetailView(Clone)/Canvas/WindowRoot/Tab/TabRoot/item2/TKSTextTMPGUI",
-    "maxSize": 14.65
-  },
-  {
     "sources": [
       "ウェディングアクセラレーション",
       "グラトニースイートディザスター"
@@ -212,18 +179,6 @@
     "source": "ダメージでWEAKゲージ減少(炎属性有利)",
     "path": "Controller/PopupCanvasFirst/PopupSpSkillDetail(Clone)/Window/Body/SkillViewRoot/Viewport/Content/SpSkillDetailItem(Clone)/Skill_Base/WeakGaugeDecreaseConditionText/Text",
     "maxSize": 16.8
-  },
-  {
-    "source": "デストレントPHASE4を神族（セカンド種族含む）の星騎士を3体以上編成に入れてクリアする ※スキップ不可",
-    "pathPrefix": "Controller/PopupCanvasFirst/PopupEventMissionListView(Clone)/Window/Body/StoryListView/Viewport/Content/item",
-    "pathSuffix": "/missionName",
-    "maxSize": 18.9
-  },
-  {
-    "source": "デストレントPHASE5を神族（セカンド種族含む）の星騎士を5体以上編成に入れてクリアする ※スキップ不可",
-    "pathPrefix": "Controller/PopupCanvasFirst/PopupEventMissionListView(Clone)/Window/Body/StoryListView/Viewport/Content/item",
-    "pathSuffix": "/missionName",
-    "maxSize": 18.95
   },
   {
     "source": "アクティブスキル",
@@ -463,5 +418,11 @@
     "source": "魔族または雷属性 / 範囲攻撃",
     "path": "Controller/PopupCanvasFirst/PopupSpEnemyDetail(Clone)/Window/Body/SpSkillGroup/SkillOnly/SkillViewRoot/Viewport/Content/PopupSpEnemyDetailSkillView(Clone)/bg/advantageText/TKSTextTMPGUI",
     "maxSize": 16.65
+  },
+  {
+    "source": "名刺をリセット",
+    "pathPrefix": "Controller/PopupCanvasFirst/PopupProfileCardView(Clone)/Window/ButtonRoot/",
+    "pathSuffix": "/TKSTextTMPGUI",
+    "fixedSize": 30
   }
 ]

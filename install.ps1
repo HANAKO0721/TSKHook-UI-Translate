@@ -162,7 +162,15 @@ $tskRetiredShopSprites = @(
     'm_event_20461.png',
     'm_event_13010.png',
     'm_event_3042.png',
-    'm_event_7026.png'
+    'm_event_7026.png',
+    'btn_wepon_picturebook.png',
+    'btn_maneuvers.png',
+    'btn_belong.png',
+    'btn_equip.png',
+    'btn_equip_atlas.png',
+    'icon_dmm_point.png',
+    'btn_chara.png',
+    'btn_team.png'
 )
 $tskInstalledSprites = Join-Path $tskPlugins 'TSKHook.UI\sprites'
 foreach ($tskRetiredName in $tskRetiredShopSprites) {
