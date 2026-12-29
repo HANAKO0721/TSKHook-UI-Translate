@@ -1,5 +1,12 @@
 [
   {
+    "source": "特定商取引法",
+    "pathPrefix": "Controller/PresenterRoot/Shop(Clone)/View/ListRoot/ShopListView(Clone)/",
+    "pathSuffix": "/ProductListCanvas/PuroductListRoot/HorizotalLayout/PaymentServicesActBtn/TKSTextTMPGUI",
+    "fixedSize": 22,
+    "characterSpacing": -7.5
+  },
+  {
     "source": "イベントアイテム",
     "path": "Controller/PresenterRoot/Warehouse(Clone)/View/TopRoot/WarehouseTopView(Clone)/Canvas/WarehouseRoot/Tab/TabRoot/item3/TKSTextTMPGUI",
     "maxSize": 21.65
@@ -113,7 +120,8 @@
   {
     "sources": [
       "トロピカルミエル",
-      "初日の出を迎えて"
+      "初日の出を迎えて",
+      "境界の幼アバター"
     ],
     "pathPrefixes": [
       "Controller/PresenterRoot/Quest(Clone)/View/TeamTopRoot/TeamTopView(Clone)/Canvas/WindowRoot/TeamRoot/TeamArea/CharaRoot/TeamTopCharaView/",
@@ -158,12 +166,15 @@
     "maxSize": 17.85
   },
   {
-    "source": "イクシリオン《色欲》",
     "paths": [
       "Controller/PresenterRoot/Gacha(Clone)/View/GachaUnitDetail/CharaDetailView(Clone)/Canvas/CharaNameRoot/Name",
       "Controller/PresenterRoot/PictureBook(Clone)/View/UnitProfileRoot/PictureBookUnitProfileRootView(Clone)/Canvas/CharaNameRoot_Shared/Name"
     ],
-    "maxSize": 23.55
+    "maxSize": 23.55,
+    "sources": [
+      "イクシリオン《色欲》",
+      "クラウディア《黄昏》"
+    ]
   },
   {
     "source": "ピックアップガチャチケット【緑】<size=70%>×</size>1",
@@ -187,8 +198,9 @@
   },
   {
     "source": "スキル合計",
-    "path": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/EffectView/effectViewLayout/SisterTeamSelectTeamEffectItemView (3)/Title",
-    "maxSize": 15
+    "maxSize": 15,
+    "pathPrefix": "Controller/PresenterRoot/Quest(Clone)/View/SisterExpeditionSisterList/SisterTeamSelectListView(Clone)/AssignedCanvas/AssignedRoot/AssignedView/EffectView/effectViewLayout/SisterTeamSelectTeamEffectItemView",
+    "pathSuffix": "/Title"
   },
   {
     "source": "シスターの編成は、確定すると次の階から適用されます。",
@@ -424,5 +436,82 @@
     "pathPrefix": "Controller/PopupCanvasFirst/PopupProfileCardView(Clone)/Window/ButtonRoot/",
     "pathSuffix": "/TKSTextTMPGUI",
     "fixedSize": 30
+  },
+  {
+    "source": "ボスチケット",
+    "path": "Controller/PresenterRoot/Quest(Clone)/View/QuestStoryRoot/QuestStoryEventView(Clone)/Canvas/Common/ItemRoot/bg/head_bg/title",
+    "maxSize": 16.65
+  },
+  {
+    "source": "フィールド効果",
+    "pathPrefix": "Controller/PresenterRoot/",
+    "pathSuffix": "/TeamTopRoot/TeamTopView(Clone)/Canvas/WindowRoot/TeamRoot/TypeChange/FieldEffectBtn/TKSTextTMPGUI",
+    "maxSize": 13.35
+  },
+  {
+    "source": "☆　クリアチーム",
+    "pathPrefix": "Controller/PresenterRoot/",
+    "pathSuffix": "/TeamTopRoot/TeamTopView(Clone)/Canvas/WindowRoot/SortieParts/ButtonRoot/ExFinisTeamBtn/Title",
+    "maxSize": 20
+  },
+  {
+    "source": "アクティブLV順",
+    "pathPrefix": "Controller/PopupCanvas",
+    "pathSuffix": "/PopupSisterDisplaySettingView(Clone)/Window/Body/SortView/radioRoot/ActiveLv/TKSTextTMPGUI",
+    "maxSize": 22
+  },
+  {
+    "source": "チームスキルLV順",
+    "pathPrefix": "Controller/PopupCanvas",
+    "pathSuffix": "/PopupSisterDisplaySettingView(Clone)/Window/Body/SortView/radioRoot/Support/TKSTextTMPGUI",
+    "maxSize": 18
+  },
+  {
+    "source": "EXスキル強化",
+    "pathPrefix": "Controller/PopupCanvas",
+    "pathSuffix": "/Window/Body/OrderView/Scroll View/Viewport/Content/Strengthen/1/TKSTextTMPGUI",
+    "maxSize": 20.65
+  },
+  {
+    "source": "コラプサー",
+    "pathPrefix": "Controller/PopupCanvas",
+    "pathSuffix": "/Affiliation/7/TKSTextTMPGUI",
+    "maxSize": 20
+  },
+  {
+    "source": "メインで選択した星騎士をお気に入りにも設定",
+    "pathPrefix": "Controller/PopupCanvas",
+    "pathSuffix": "/PopupProfileCardEditView(Clone)/Window/Body/CheckBox/Toggle/TKSTextTMPGUI",
+    "maxSize": 15.2
+  },
+  {
+    "source": "アイテムから獲得",
+    "pathPrefix": "Controller/PopupCanvas",
+    "pathSuffix": "/PopupItemDetail(Clone)/Window/Btns/ObtainFromItemBtn/TKSTextTMPGUI",
+    "maxSize": 27
+  },
+  {
+    "source": "このストーリーの閲覧後に動画が再生されます、音声にご注意ください",
+    "pathPrefix": "Controller/PopupCanvas",
+    "pathSuffix": "/PopupPlayAdvCheckView(Clone)/Window/Body/movieCautionText",
+    "maxSize": 18.1
+  },
+  {
+    "source": "現在のスタミナ回復(1回あたり)の消費ジュエル",
+    "pathPrefix": "Controller/PopupCanvas",
+    "pathSuffix": "/PopupDialogCheckUseJewel(Clone)/Window/Body/BodyBg/ItemBlock/InfoRoot/UseJewelDetailText",
+    "maxSize": 16.25
+  },
+  {
+    "source": "アクティブスキル",
+    "pathPrefix": "Controller/PresenterRoot/",
+    "pathSuffix": "/TeamListView(Clone)/StatusCanvas/StatusRoot/StatusView/Info/Growth/SisterActiveRoot/Title",
+    "maxSize": 14
+  },
+  {
+    "source": "設定なし",
+    "pathPrefix": "Controller/PresenterRoot/",
+    "pathSuffix": "/ProfileIconFrameListView(Clone)/IconRoot/UnSetRoot/UnSetText",
+    "maxSize": 20
   }
 ]
