@@ -513,5 +513,20 @@
     "pathPrefix": "Controller/PresenterRoot/",
     "pathSuffix": "/ProfileIconFrameListView(Clone)/IconRoot/UnSetRoot/UnSetText",
     "maxSize": 20
+  },
+  {
+    "source": "魔族または水属性の味方のATK200％（練気50以上の時、250％）アップ（30CT）/行動CT20％短縮（5CT）（練気25以上の時、10CT）/ノーツを5～5前方に移動 ※2つの条件を満たした場合でも効果は重複しない/このEXスキル使用後、練気が5増加する",
+    "path": "Controller/PopupCanvasFirst/PopupSkillDetail(Clone)/Window/Body/Skill1/Skill_Base/Scroll View/Viewport/Content/SkilDetailText",
+    "maxSize": 17.95
+  },
+  {
+    "source": "フィルター",
+    "path": "Controller/PopupCanvasFirst/PictureBookPopupCharaDisplaySettingView(Clone)/Window/Body/TabView/TabRoot/item1/TKSTextTMPGUI",
+    "maxSize": 19.4
+  },
+  {
+    "source": "ログインボーナス",
+    "path": "Controller/PopupCanvasFirst/PopupHomeMenu(Clone)/Window/Body/ListRoot/ListView/Viewport/Content/loginBonusList/LoginBonusListButton/TKSTextTMPGUI",
+    "maxSize": 20
   }
 ]

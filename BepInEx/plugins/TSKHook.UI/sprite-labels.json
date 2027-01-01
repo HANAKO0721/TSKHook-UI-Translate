@@ -4683,5 +4683,188 @@
     "replacement": "sprites/free_gacha3.png",
     "sourceWidth": 151,
     "sourceHeight": 76
+  },
+  "038_01": {
+    "replacement": "sprites/038_01.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "stamp_anima": {
+    "replacement": "sprites/stamp_anima.png",
+    "sourceWidth": 183,
+    "sourceHeight": 184
+  },
+  "btn_clan": {
+    "replacement": "sprites/btn_clan.png",
+    "sourceWidth": 88,
+    "sourceHeight": 92
+  },
+  "btn_mainstory": {
+    "replacement": "sprites/btn_mainstory_static.png",
+    "sourceWidth": 340,
+    "sourceHeight": 488
+  },
+  "btn_eventstory": {
+    "replacement": "sprites/btn_eventstory_static.png",
+    "sourceWidth": 340,
+    "sourceHeight": 238
+  },
+  "special_info_chara_1079003": {
+    "replacement": "sprites/special_info_chara_1079003.png",
+    "sourceWidth": 503,
+    "sourceHeight": 650
+  },
+  "special_info_chara_1115002": {
+    "replacement": "sprites/special_info_chara_1115002.png",
+    "sourceWidth": 503,
+    "sourceHeight": 650
+  },
+  "special_info_chara_1120002": {
+    "replacement": "sprites/special_info_chara_1120002.png",
+    "sourceWidth": 503,
+    "sourceHeight": 650
+  },
+  "btn04": {
+    "replacement": "sprites/special_nav_btn04.png",
+    "sourceWidth": 237,
+    "sourceHeight": 56,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/SpecialSiteRootView/"
+  },
+  "btn05": {
+    "replacement": "sprites/special_nav_btn05.png",
+    "sourceWidth": 237,
+    "sourceHeight": 56,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/SpecialSiteRootView/"
+  },
+  "btn06": {
+    "replacement": "sprites/special_nav_btn06.png",
+    "sourceWidth": 237,
+    "sourceHeight": 56,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/SpecialSiteRootView/"
+  },
+  "btn_ticket_change_0047001": {
+    "replacement": "sprites/btn_ticket_change_0047001.png",
+    "sourceWidth": 132,
+    "sourceHeight": 108,
+    "imagePathPrefix": "Controller/PresenterRoot/Gacha(Clone)/"
+  },
+  "027_02": {
+    "replacement": "sprites/027_02.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "027_03": {
+    "replacement": "sprites/027_03.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "027_04": {
+    "replacement": "sprites/027_04.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "036_01": {
+    "replacement": "sprites/036_01.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "036_02": {
+    "replacement": "sprites/036_02.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "081_03": {
+    "replacement": "sprites/081_03.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "085_01": {
+    "replacement": "sprites/085_01.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "086_01": {
+    "replacement": "sprites/086_01.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "086_02": {
+    "replacement": "sprites/086_02.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "086_04": {
+    "replacement": "sprites/086_04.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "076_01": {
+    "replacement": "sprites/076_01.png",
+    "sourceWidth": 1024,
+    "sourceHeight": 1024
+  },
+  "special_info_sister_1079003": {
+    "replacement": "sprites/special_info_sister_1079003.png",
+    "sourceWidth": 503,
+    "sourceHeight": 650
+  },
+  "special_info_sister_1115002": {
+    "replacement": "sprites/special_info_sister_1115002.png",
+    "sourceWidth": 503,
+    "sourceHeight": 650
+  },
+  "special_btn_sister_1079003": {
+    "replacement": "sprites/special_btn_sister_1079003.png",
+    "sourceWidth": 162,
+    "sourceHeight": 162,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/"
+  },
+  "special_btn_sister_1115002": {
+    "replacement": "sprites/special_btn_sister_1115002.png",
+    "sourceWidth": 162,
+    "sourceHeight": 162,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/"
+  },
+  "special_btn_chara_1079003": {
+    "replacement": "sprites/special_btn_chara_1079003.png",
+    "sourceWidth": 162,
+    "sourceHeight": 162,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/"
+  },
+  "special_btn_chara_1115002": {
+    "replacement": "sprites/special_btn_chara_1115002.png",
+    "sourceWidth": 162,
+    "sourceHeight": 162,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/"
+  },
+  "special_btn_chara_1120002": {
+    "replacement": "sprites/special_btn_chara_1120002.png",
+    "sourceWidth": 162,
+    "sourceHeight": 162,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/"
+  },
+  "special_btn_gacha_0358": {
+    "replacement": "sprites/special_btn_gacha_0358.png",
+    "sourceWidth": 162,
+    "sourceHeight": 162,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/"
+  },
+  "special_btn_mission_0125": {
+    "replacement": "sprites/special_btn_mission_0125.png",
+    "sourceWidth": 162,
+    "sourceHeight": 162,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/"
+  },
+  "btn03": {
+    "replacement": "sprites/special_nav_btn03.png",
+    "sourceWidth": 237,
+    "sourceHeight": 56,
+    "imagePathPrefix": "Controller/PresenterRoot/SpecialSite(Clone)/SpecialSiteRootView/"
+  },
+  "btn_pickup_ticket_0036014": {
+    "replacement": "sprites/btn_pickup_ticket_0036014.png",
+    "sourceWidth": 132,
+    "sourceHeight": 108,
+    "imagePathPrefix": "Controller/PresenterRoot/Gacha(Clone)/"
   }
 }
